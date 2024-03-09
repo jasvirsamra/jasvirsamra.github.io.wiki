@@ -1,6 +1,6 @@
 Welcome to Jasvirsamra Wiki
 
-Project name
+Excel templates
 
 Table of contents
 
