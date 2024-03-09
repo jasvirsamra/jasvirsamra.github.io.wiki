@@ -1,30 +1,19 @@
-Welcome to the jasvirsamra.github.io wiki!
-![Brown Creative Vintage Rustic Motivational Quote Poster](https://github.com/jasvirsamra/jasvirsamra.github.io/assets/160802970/52893f6f-1904-48d5-a167-e97abe3135f6)
+Welcome to Jasvirsamra Wiki
 
-*** My first Wiki Ever***
+Project name
 
-project : join me for creating excel templates
+Table of contents
 
-{Excel for professionals }(provide me details on the forum)
+Description
 
-Excel for Students (link)
+This site will help creating excel templates
+Installation 
+Not required 
 
-table of contents : useful templates 👍
+Usage
 
-Template for science students
-template for colleges
-template for invocing
-template for inventory
-template for automation 
+Automation of routine work
 
-Credits: Trios College , Michael Lewis
+Credits
 
-About me: Jasvir Singh Samra
-
-I am a techno Manager with graduation in science and completed my Masters in business administration, I have 08 years of experience in customer service and learned to provide solutions to repetitive work through excel.
-
-
-Career Goals
-
-To develop some useful Appplications that can automate human work
-To develop application to reach your answers easily
+© 2024 jasvirsamra
