@@ -18,4 +18,4 @@ Automation of routine work
 
 Credits
 
-© 2024 jasvirsamra
+Trios College , Michael Lewis
